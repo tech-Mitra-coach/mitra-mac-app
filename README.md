@@ -6,7 +6,7 @@ A native macOS application for accessing Mitra - your personal coaching and rela
 
 Mitra is a platform designed to help individuals and couples grow through guided coaching experiences. This Mac app provides a dedicated full-screen interface for the best Mitra experience on your Mac.
 
-Visit: https://mitra-servers.fly.dev/
+Visit: https://mitra.coach/
 
 ## System Requirements
 
@@ -58,7 +58,6 @@ Since this app is not code-signed with an Apple Developer certificate, macOS wil
 - This app is a simple wrapper around the Mitra web application
 - No data is collected or stored locally by this app
 - All data handling follows Mitra's privacy policies
-- The app only connects to https://mitra-servers.fly.dev
 
 ## License
 
